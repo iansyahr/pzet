@@ -349,7 +349,7 @@ dialog[open]{animation:dlgIn .25s cubic-bezier(.05,.7,.1,1)}
 .cmp-card dd{margin:2px 0 0;font-size:16px;line-height:24px;font-weight:500;font-variant-numeric:tabular-nums}
 /* PTN logo tile: white in both themes so JPG logos with white backgrounds blend in */
 .plogo{position:relative;display:inline-grid;place-items:center;flex:none;width:var(--ls,32px);height:var(--ls,32px);border-radius:calc(var(--ls,32px) * .28);background:#fff;box-shadow:inset 0 0 0 1px var(--outline-variant);overflow:hidden;vertical-align:middle}
-.plogo img{width:84%;height:84%;object-fit:contain;display:block}
+.plogo img{width:77%;height:77%;object-fit:contain;display:block}  /* logos are opaque white squares: at <=77% their corners stay inside the tile's rounded outline, down to the 24px tile */
 .plogo .ini{display:none;font-size:calc(var(--ls,32px) * .32);font-weight:700;letter-spacing:0;color:var(--on-primary-container)}
 .plogo.fb{background:var(--primary-container);box-shadow:none}
 .plogo.fb .ini{display:block}
@@ -814,7 +814,7 @@ const initials = p => p.split(/\s+/)[0].slice(0, 4);
 const logo = (p, size = 32) => `<span class="plogo" style="--ls:${size}px" title="${esc(fullName(p))}"><img src="${logoSrc(p)}" alt="Logo ${esc(p)}" loading="lazy" decoding="async" onerror="logoErr(this)"><span class="ini" aria-hidden="true">${esc(initials(p))}</span></span>`;
 const svgLogo = (p, x, y, s) => `<g pointer-events="none"><rect x="${x}" y="${y}" width="${s}" height="${s}" rx="${(s * .28).toFixed(1)}" fill="#fff" stroke="var(--outline-variant)"/>`
   + `<text x="${x + s / 2}" y="${y + s / 2 + s * .13}" font-size="${(s * .34).toFixed(1)}" font-weight="700" text-anchor="middle" fill="#4F378B" style="display:none">${esc(initials(p).slice(0, 3))}</text>`
-  + `<image href="${logoSrc(p)}" x="${x + s * .1}" y="${y + s * .1}" width="${s * .8}" height="${s * .8}" preserveAspectRatio="xMidYMid meet" onerror="logoErr(this)"/></g>`;
+  + `<image href="${logoSrc(p)}" x="${x + s * .11}" y="${y + s * .11}" width="${s * .78}" height="${s * .78}" preserveAspectRatio="xMidYMid meet" onerror="logoErr(this)"/></g>`;
 
 /* ---------- data ---------- */
 const DATA = RAW.map(r => ({id:r[0], ptn:r[1], prodi:r[2], jj:r[3], n:r[4], min:r[5], max:r[6], avg:r[7]}));
