@@ -1,0 +1,9 @@
+Logo Prosus INTEN: dari situs resmi https://prosusinten.org/img/logo_inten.png (Desember 2026).
+Yang dipakai hanya bagian oval "INTEN" (dipotong dari gambar asli 303 x 48), tanpa tulisan
+"PROSUS INTEN" dan slogan. Latar tetap transparan seperti aslinya.
+Di gambar asli, ujung kanan oval terpotong (kolom 87 ke kanan kosong). Ujung itu dibuat ulang:
+elips dicocokkan ke tepi oval yang utuh, lalu bagian yang hilang (1 kolom, warna biru tua cincin)
+digambar dengan tepi halus. Piksel asli tidak diubah. Hasil: 88 x 38 piksel.
+- logo-prosus-inten.avif: avifenc kualitas 85, YUV 4:4:4, alpha kualitas 80, ditandai sRGB (dipakai webapps)
+- logo-prosus-inten.webp: cwebp kualitas 90, alpha tanpa kompresi (cadangan untuk browser tanpa dukungan AVIF)
+Logo adalah milik Prosus INTEN.

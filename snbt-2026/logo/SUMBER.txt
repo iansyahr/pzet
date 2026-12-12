@@ -1,0 +1,101 @@
+Sumber logo PTN (diunduh dari Wikipedia / Wikimedia Commons, Desember 2026).
+Logo adalah milik masing-masing perguruan tinggi. Webapps ini tidak berafiliasi dengan PTN mana pun.
+Webapps memakai file .avif (paling kecil; dibuat dengan avifenc, kualitas 50, latar diratakan putih karena logo selalu tampil di kotak putih). File .webp (transparan) dipakai otomatis oleh browser yang belum mendukung AVIF (Safari sebelum iOS 16). File .png adalah sumber aslinya.
+
+ipb.png	IPB - Institut Pertanian Bogor	Wikipedia bahasa Indonesia: Logo_IPB.png
+isi-denpasar.png	ISI DENPASAR - Institut Seni Indonesia Denpasar	Wikipedia bahasa Indonesia: Logo-isibali-1.png
+isi-ska.png	ISI SKA - Institut Seni Indonesia Surakarta	Wikipedia bahasa Indonesia: Isi-ver.01.png
+isi-yogyakarta.png	ISI YOGYAKARTA - Institut Seni Indonesia Yogyakarta	Wikipedia bahasa Indonesia: Emblem_of_Institut_Seni_Indonesia_Yogyakarta.png
+itb.png	ITB - Institut Teknologi Bandung	Wikipedia bahasa Indonesia: Logo_Institut_Teknologi_Bandung.png
+itera.png	ITERA - Institut Teknologi Sumatera	Wikipedia bahasa Indonesia: Logo_ITERA.png
+itk.png	ITK - Institut Teknologi Kalimantan	Wikipedia bahasa Indonesia: Logo_ITK.png
+its.png	ITS - Institut Teknologi Sepuluh Nopember	Wikipedia bahasa Indonesia: Institut_Teknologi_Sepuluh_Nopember_seal.svg
+pens.png	PENS - Politeknik Elektronika Negeri Surabaya	Wikipedia bahasa Indonesia: Logo_PENS.png
+pnb.png	PNB - Politeknik Negeri Bali	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Bali.png
+pnc.png	PNC - Politeknik Negeri Cilacap	Wikipedia bahasa Indonesia: Politeknik_Negeri_Cilacap.png
+pnj.png	PNJ - Politeknik Negeri Jakarta	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Jakarta.jpg
+pnm.png	PNM - Politeknik Negeri Madiun	Wikipedia bahasa Indonesia: Politeknik_Negeri_Madiun.png
+pnp.png	PNP - Politeknik Negeri Padang	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Padang_(2014).svg
+polandra.png	POLANDRA - Politeknik Negeri Indramayu	Wikipedia bahasa Indonesia: Politeknik-Negeri-Indramayu.png
+polban.png	POLBAN - Politeknik Negeri Bandung	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Bandung.svg
+poliban.png	POLIBAN - Politeknik Negeri Banjarmasin	Wikipedia bahasa Indonesia: Logo_Poliban.png
+polibatam.png	POLIBATAM - Politeknik Negeri Batam	Wikipedia bahasa Indonesia: Politeknik_Negeri_Batam.png
+polije.png	POLIJE - Politeknik Negeri Jember	Wikipedia bahasa Indonesia: Logo_Polije.png
+polimarin.png	POLIMARIN - Politeknik Maritim Negeri Indonesia	Wikipedia bahasa Indonesia: Logo_Polimarin.png
+polimedia.png	POLIMEDIA - Politeknik Negeri Media Kreatif	Wikipedia bahasa Indonesia: Berkas:Logo-Polimedia.png
+polinela.png	POLINELA - Politeknik Negeri Lampung	Wikipedia bahasa Indonesia: Polinela_logo_color_400.png
+polinema.png	POLINEMA - Politeknik Negeri Malang	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Malang.png
+polines.png	POLINES - Politeknik Negeri Semarang	Wikipedia bahasa Indonesia: Logo-Polines.png
+politala.png	POLITALA - Politeknik Negeri Tanah Laut	Wikipedia bahasa Indonesia: Logo_Politala_segi_lima.png
+polman-bandung.png	POLMAN BANDUNG - Politeknik Manufaktur Negeri Bandung	Wikipedia bahasa Indonesia: Logo_Polman_Bandung.png
+polmed.png	POLMED - Politeknik Negeri Medan	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Medan.png
+polnam.png	POLNAM - Politeknik Negeri Ambon	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Ambon.png
+polnep.png	POLNEP - Politeknik Negeri Pontianak	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Pontianak.png
+polsri.png	POLSRI - Politeknik Negeri Sriwijaya	Wikipedia bahasa Indonesia: Politeknik_Negeri_Sriwijaya_logo.svg
+polsub.png	POLSUB - Politeknik Negeri Subang	Wikipedia bahasa Indonesia: Politeknik_Negeri_Subang.webp
+poltekba.png	POLTEKBA - Politeknik Negeri Balikpapan	Wikipedia bahasa Indonesia: Logo_Politeknik_Negeri_Balikpapan.svg
+poltera.png	POLTERA - Politeknik Negeri Madura	Wikipedia bahasa Indonesia: Badge_POLTERA.png
+ppns.png	PPNS - Politeknik Perkapalan Negeri Surabaya	Wikipedia bahasa Indonesia: Logo_PPNS.png
+ub.png	UB - Universitas Brawijaya	Wikipedia bahasa Indonesia: Logo_Universitas_Brawijaya.svg
+ubb.png	UBB - Universitas Bangka Belitung	Wikipedia bahasa Indonesia: Logo_UBB.png
+ubt.png	UBT - Universitas Borneo Tarakan	Wikipedia bahasa Indonesia: Logo_Universitas_Borneo_Tarakan.png
+ugm.png	UGM - Universitas Gadjah Mada	Wikipedia bahasa Indonesia: Emblem_of_Universitas_Gadjah_Mada.svg
+ui.png	UI - Universitas Indonesia	Wikipedia bahasa Indonesia: Makara_of_Universitas_Indonesia.svg
+uin-alauddin.png	UIN ALAUDDIN - Universitas Islam Negeri Alauddin Makassar	Wikipedia bahasa Indonesia: Logo_UIN_Alauddin.png
+uin-bandung.png	UIN BANDUNG - Universitas Islam Negeri Sunan Gunung Djati Bandung	Wikimedia Commons: File:Logo UIN SGD.jpg
+uin-gusdur.png	UIN GUSDUR - Universitas Islam Negeri K.H. Abdurrahman Wahid Pekalongan	Wikipedia bahasa Indonesia: Logo_UIN_Pekalongan.png
+uin-jambi.png	UIN JAMBI - Universitas Islam Negeri Sulthan Thaha Saifuddin Jambi	Wikimedia Commons: File:Logo UIN STS Jambi.jpg
+uin-jkt.png	UIN JKT - Universitas Islam Negeri Syarif Hidayatullah Jakarta	Wikipedia bahasa Indonesia: Logo_UIN_Syarif_Hidayatullah_Jakarta.png
+uin-malang.png	UIN MALANG - Universitas Islam Negeri Maulana Malik Ibrahim Malang	Wikipedia bahasa Indonesia: UIN_MAULANA_MALIK_IBRAHIM.jpg
+uin-riau.png	UIN RIAU - Universitas Islam Negeri Sultan Syarif Kasim Riau	Wikipedia bahasa Indonesia: Logo_UIN_Suska_Riau.png
+uin-sby.png	UIN SBY - Universitas Islam Negeri Sunan Ampel Surabaya	Wikipedia bahasa Indonesia: UIN_SUNAN_AMPEL.jpg
+uin-su.png	UIN SU - Universitas Islam Negeri Sumatera Utara	Wikipedia bahasa Indonesia: Logo-UIN-SU-Medan-PNG-1.png
+uin-suka.png	UIN SUKA - Universitas Islam Negeri Sunan Kalijaga Yogyakarta	Wikipedia bahasa Indonesia: Logo_UIN_Sunan_Kalijaga.png
+uin-walisongo.png	UIN WALISONGO - Universitas Islam Negeri Walisongo Semarang	Wikimedia Commons: File:Logo UIN Walisongo Official.png
+ulm.png	ULM - Universitas Lambung Mangkurat	Wikipedia bahasa Indonesia: Universitas_Lambung_Mangkurat.png
+um.png	UM - Universitas Negeri Malang	Wikipedia bahasa Indonesia: Lambang_Universitas_Negeri_Malang.jpg
+umrah.png	UMRAH - Universitas Maritim Raja Ali Haji	Wikipedia bahasa Indonesia: Lambang_Universitas_Maritim_Raja_Ali_Haji.png
+unair.png	UNAIR - Universitas Airlangga	Wikipedia bahasa Indonesia: Logo-Branding-UNAIR-biru.png
+unand.png	UNAND - Universitas Andalas	Wikipedia bahasa Indonesia: Logo_Unand_PTNBH.png
+undana.png	UNDANA - Universitas Nusa Cendana	Wikipedia bahasa Indonesia: Logo_Undana.png
+undiksha.png	UNDIKSHA - Universitas Pendidikan Ganesha	Wikipedia bahasa Indonesia: Logo_undiksha.png
+undip.png	UNDIP - Universitas Diponegoro	Wikipedia bahasa Indonesia: UNDIPOfficial.png
+unej.png	UNEJ - Universitas Jember	Wikipedia bahasa Indonesia: Logo_unej.png
+unesa.png	UNESA - Universitas Negeri Surabaya	Wikipedia bahasa Indonesia: State_University_of_Surabaya_logo.png
+ung.png	UNG - Universitas Negeri Gorontalo	Wikipedia bahasa Indonesia: 1._UNG_Warna.jpg
+unhalu.png	UNHALU - Universitas Halu Oleo	Wikipedia bahasa Indonesia: Logo_Universitas_Halu_Oleo.png
+unhas.png	UNHAS - Universitas Hasanuddin	Wikipedia bahasa Indonesia: Logo-Resmi-Unhas-1.png
+unib.png	UNIB - Universitas Bengkulu	Wikipedia bahasa Indonesia: Logo_UNIB.png
+unila.png	UNILA - Universitas Lampung	Wikipedia bahasa Indonesia: Logo_UnivLampung.png
+unimal.png	UNIMAL - Universitas Malikussaleh	Wikipedia bahasa Indonesia: Logo-Unimal-Aceh_Utara.png
+unimed.png	UNIMED - Universitas Negeri Medan	Wikipedia bahasa Indonesia: Lambang_Universitas_Negeri_Medan.png
+unipa.png	UNIPA - Universitas Papua	Wikipedia bahasa Indonesia: Logo_Universitas_Papua.png
+unj.png	UNJ - Universitas Negeri Jakarta	Wikipedia bahasa Indonesia: Lambang_baru_UNJ.png
+unja.png	UNJA - Universitas Jambi	Wikipedia bahasa Indonesia: Logo_Universitas_Jambi_Terbaru_(2025).png
+unkhair.png	UNKHAIR - Universitas Khairun	Wikipedia bahasa Indonesia: Logo_Universitas_Khairun.png
+unmul.png	UNMUL - Universitas Mulawarman	Wikipedia bahasa Indonesia: Unmul_logo_low.svg
+unnes.png	UNNES - Universitas Negeri Semarang	Wikipedia bahasa Indonesia: Logo_of_Universitas_Negeri_Semarang.jpg
+unp.png	UNP - Universitas Negeri Padang	Wikipedia bahasa Indonesia: Padang_State_University_logo.png
+unpad.png	UNPAD - Universitas Padjadjaran	Wikipedia bahasa Indonesia: Lambang_Universitas_Padjadjaran.svg
+unpatti.png	UNPATTI - Universitas Pattimura	Wikipedia bahasa Indonesia: Logo_Universitas_Pattimura_Terbaru.png
+unram.png	UNRAM - Universitas Mataram	Wikipedia bahasa Indonesia: LogoUnram.png
+unri.png	UNRI - Universitas Riau	Wikipedia bahasa Indonesia: LOGO-UNRI.png
+uns.png	UNS - Universitas Sebelas Maret	Wikipedia bahasa Indonesia: Logo_UNS.png
+unsika.png	UNSIKA - Universitas Singaperbangsa Karawang	Wikipedia bahasa Indonesia: Logo_Universitas_Singaperbangsa_Karawang.png
+unsil.png	UNSIL - Universitas Siliwangi	Wikipedia bahasa Indonesia: Logo-Universitas-Siliwangi.png
+unsoed.png	UNSOED - Universitas Jenderal Soedirman	Wikipedia bahasa Indonesia: Logo_Unsoed.png
+unsrat.png	UNSRAT - Universitas Sam Ratulangi	Wikipedia bahasa Indonesia: Logo_unsrat.png
+unsri.png	UNSRI - Universitas Sriwijaya	Wikipedia bahasa Indonesia: Lambang_Universitas_Sriwijaya.png
+unsyiah.png	UNSYIAH - Universitas Syiah Kuala	Wikipedia bahasa Indonesia: Unsyiah.svg
+untad.png	UNTAD - Universitas Tadulako	Wikipedia bahasa Indonesia: Logo_Untad_Baru.jpg
+untan.png	UNTAN - Universitas Tanjungpura	Wikipedia bahasa Indonesia: Lambang_Universitas_Tanjungpura.png
+untidar.png	UNTIDAR - Universitas Tidar	Wikipedia bahasa Indonesia: Logo_Untidar.jpg
+untirta.png	UNTIRTA - Universitas Sultan Ageng Tirtayasa	Wikipedia bahasa Indonesia: Universitas_Sultan_Ageng_Tirtayasa.svg
+unud.png	UNUD - Universitas Udayana	Wikipedia bahasa Indonesia: Logo_Universitas_Udayana.png
+uny.png	UNY - Universitas Negeri Yogyakarta	Wikipedia bahasa Indonesia: Emblem_of_Yogyakarta_State_University.svg
+upi.png	UPI - Universitas Pendidikan Indonesia	Wikipedia bahasa Indonesia: Logo_Almamater_UPI.svg
+upnv-jatim.png	UPNV JATIM - Universitas Pembangunan Nasional Veteran Jawa Timur	Wikipedia bahasa Indonesia: Logo_UPN_Veteran_Jawa_Timur.png
+upnvj.png	UPNVJ - Universitas Pembangunan Nasional Veteran Jakarta	Wikipedia bahasa Indonesia: Logo_UPNVJ.png
+upnyk.png	UPNYK - Universitas Pembangunan Nasional Veteran Yogyakarta	Wikipedia bahasa Indonesia: Logo_Universitas_Pembangunan_Nasional_Veteran_Yogyakarta.png
+upr.png	UPR - Universitas Palangka Raya	Wikipedia bahasa Indonesia: Logo_Universitas_Palangka_Raya.png
+usu.png	USU - Universitas Sumatera Utara	Wikipedia bahasa Indonesia: Logo_Universitas_Sumatera_Utara.svg
